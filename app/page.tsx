@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { QuickCheck } from "./quick-check";
 import {
   IconArrowRight,
   IconFreeBin,
@@ -118,6 +119,8 @@ export default function LandingPage() {
           </div>
         </div>
       </div>
+
+      <QuickCheck />
 
       <section className="tools" aria-label="Tools">
         {tools.map((tool) => (
