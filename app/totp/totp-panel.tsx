@@ -146,7 +146,7 @@ export function TotpPanel() {
               {error && (
                 <>
                   <span className="dot-sep" />
-                  <span style={{ color: "#ff8f8f" }}>{error}</span>
+                  <span style={{ color: "var(--danger)" }}>{error}</span>
                 </>
               )}
             </div>
@@ -201,7 +201,7 @@ export function TotpPanel() {
                   cy="22"
                   r="18"
                   fill="none"
-                  stroke="rgba(255,255,255,0.09)"
+                  stroke="rgba(0,0,0,0.09)"
                   strokeWidth="3"
                 />
                 <circle
@@ -217,8 +217,8 @@ export function TotpPanel() {
                 />
                 <defs>
                   <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stopColor="#8b6bff" />
-                    <stop offset="1" stopColor="#4ad9ff" />
+                    <stop offset="0" stopColor="#486f5a" />
+                    <stop offset="1" stopColor="#8fae9c" />
                   </linearGradient>
                 </defs>
               </svg>

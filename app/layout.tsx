@@ -2,13 +2,13 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Toolkit",
+  title: "guar",
   description: "Card number and one-time code utilities.",
   icons: [{ url: "/icon.svg", sizes: "any", type: "image/svg+xml" }],
 };
 
 export const viewport: Viewport = {
-  themeColor: "#08080b",
+  themeColor: "#ececea",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

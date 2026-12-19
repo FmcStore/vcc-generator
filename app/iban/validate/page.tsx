@@ -4,7 +4,7 @@ import { AppShell } from "@/components/shell";
 import { IbanValidator } from "./iban-validator";
 
 export const metadata: Metadata = {
-  title: "IBAN Validation · Toolkit",
+  title: "IBAN Validation · guar",
 };
 
 export default function IbanValidatePage() {

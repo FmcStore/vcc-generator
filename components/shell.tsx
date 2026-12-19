@@ -27,7 +27,7 @@ export function AppShell({ active, children }: { active: NavKey; children: React
           <span className="brand__mark" aria-hidden="true">
             <BrandMark size={16} />
           </span>
-          <span className="brand__name">Toolkit</span>
+          <span className="brand__name">guar</span>
         </Link>
         <nav className="nav" aria-label="Tools">
           <span className="nav__label">Workspace</span>
@@ -61,7 +61,7 @@ export function AppShell({ active, children }: { active: NavKey; children: React
           <span className="brand__mark" aria-hidden="true">
             <BrandMark size={16} />
           </span>
-          <span className="brand__name">Toolkit</span>
+          <span className="brand__name">guar</span>
         </Link>
         <nav className="nav-icons" aria-label="Tools">
           {NAV.map((item) => (
@@ -101,7 +101,7 @@ export function AppShell({ active, children }: { active: NavKey; children: React
       </header>
       <div className="main">{children}</div>
       <footer className="appfoot">
-        <span>Toolkit · card and token utilities</span>
+        <span>guar · card and token utilities</span>
         <a
           className="footlink"
           href="https://t.me/masantoid"

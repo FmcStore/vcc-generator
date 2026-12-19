@@ -14,7 +14,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const entry = freeBinBySlug(slug);
-  return { title: entry ? `${entry.name} · Toolkit` : "Free BIN · Toolkit" };
+  return { title: entry ? `${entry.name} · guar` : "Free BIN · guar" };
 }
 
 export default async function FreeBinDetailPage({

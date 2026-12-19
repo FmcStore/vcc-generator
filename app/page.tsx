@@ -59,7 +59,7 @@ export default function LandingPage() {
           <span className="brand__mark" aria-hidden="true">
             <BrandMark size={16} />
           </span>
-          <span className="brand__name">Toolkit</span>
+          <span className="brand__name">guar</span>
         </Link>
         <nav className="landing__nav" aria-label="Tools">
           {navLinks.map((link) => (
@@ -75,7 +75,7 @@ export default function LandingPage() {
 
       <div className="landing__top">
         <section className="hero">
-          <span className="hero__eyebrow">Card &amp; token toolkit</span>
+          <span className="hero__eyebrow">Card &amp; token utilities</span>
           <h1 className="hero__title">
             Cards and codes,
             <br />

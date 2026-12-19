@@ -4,7 +4,7 @@ import { AppShell } from "@/components/shell";
 import { IbanGenerator } from "./iban-generator";
 
 export const metadata: Metadata = {
-  title: "IBAN Generator · Toolkit",
+  title: "IBAN Generator · guar",
 };
 
 export default function IbanPage() {

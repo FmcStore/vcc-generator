@@ -3,7 +3,7 @@ import { AppShell } from "@/components/shell";
 import { BinLookupPanel } from "./lookup-panel";
 
 export const metadata: Metadata = {
-  title: "BIN Lookup · Toolkit",
+  title: "BIN Lookup · guar",
 };
 
 export default function LookupPage() {

@@ -3,7 +3,7 @@ import { AppShell } from "@/components/shell";
 import { TotpPanel } from "./totp-panel";
 
 export const metadata: Metadata = {
-  title: "TOTP · Toolkit",
+  title: "TOTP · guar",
 };
 
 export default function TotpPage() {
