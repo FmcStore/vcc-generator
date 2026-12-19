@@ -4,7 +4,6 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "guar",
   description: "Card number and one-time code utilities.",
-  icons: [{ url: "/icon.svg", sizes: "any", type: "image/svg+xml" }],
 };
 
 export const viewport: Viewport = {

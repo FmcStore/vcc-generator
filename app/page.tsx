@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  BrandMark,
   IconArrowRight,
   IconFreeBin,
   IconGenerator,
@@ -57,7 +56,7 @@ export default function LandingPage() {
       <header className="landing__bar">
         <Link className="brand" href="/">
           <span className="brand__mark" aria-hidden="true">
-            <BrandMark size={16} />
+            <img src="/icon.png" alt="" width={30} height={30} />
           </span>
           <span className="brand__name">guar</span>
         </Link>

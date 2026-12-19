@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  BrandMark,
   IconFreeBin,
   IconGenerator,
   IconGlobe,
@@ -25,7 +24,7 @@ export function AppShell({ active, children }: { active: NavKey; children: React
       <aside className="sidebar">
         <Link className="brand" href="/">
           <span className="brand__mark" aria-hidden="true">
-            <BrandMark size={16} />
+            <img src="/icon.png" alt="" width={30} height={30} />
           </span>
           <span className="brand__name">guar</span>
         </Link>
@@ -59,7 +58,7 @@ export function AppShell({ active, children }: { active: NavKey; children: React
       <header className="topbar">
         <Link className="brand" href="/">
           <span className="brand__mark" aria-hidden="true">
-            <BrandMark size={16} />
+            <img src="/icon.png" alt="" width={30} height={30} />
           </span>
           <span className="brand__name">guar</span>
         </Link>
