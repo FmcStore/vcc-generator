@@ -1099,6 +1099,7 @@ iin_start,iin_end,number_length,number_luhn,scheme,brand,type,prepaid,country,ba
 443913,,,,visa,,debit,,AE,EMIRATES NBD,,,00971600540000,
 444054,,,,visa,,credit,,BR,ITAU,,,551140014848,
 444296,,,,visa,,debit,,US,MERRILL LYNCH,,,8002624636,
+444363,,,,visa,,,,
 444395,,,,visa,,credit,,US,BANK OF AMERICA,,,8666171859,
 444444,,,,visa,,credit,,PL,,,,,
 444449,,,,visa,,credit,,MX,SCOTIA,,,,

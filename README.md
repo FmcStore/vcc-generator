@@ -7,7 +7,7 @@ Everything runs locally. No sign-up, no accounts, no external API calls at runti
 ## Features
 
 - **Generator** (`/generator`): build Luhn-valid card numbers from any prefix, single or batch, with month/year prefill and brand detection for Visa, Mastercard, and Amex.
-- **BIN Lookup** (`/lookup`): check a prefix against 3,442 bundled BIN records and see scheme, type, category, issuer, and country.
+- **BIN Lookup** (`/lookup`): check a prefix against 3,443 bundled BIN records and see scheme, type, category, issuer, and country.
 - **Free BIN** (`/free-bin`): named test prefixes with network and region details.
 - **IBAN Generator** (`/iban`): checksum-valid IBANs for 95 countries, with print formatting and BBAN field breakdown.
 - **IBAN Validation** (`/iban/validate`): check an IBAN, see the checksum, country, and per-field BBAN values.
