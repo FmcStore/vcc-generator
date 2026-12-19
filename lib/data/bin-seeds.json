@@ -1,0 +1,1007 @@
+{
+ "4242": {
+  "status": "ok",
+  "query": "4242",
+  "rows": [
+   {
+    "bin": "424200",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "PREPAID CLASSIC",
+    "issuer": "LANDESBANK BADEN-WUERTTEMBERG",
+    "countryCode": "DE",
+    "country": "GERMANY"
+   },
+   {
+    "bin": "424201",
+    "brand": "VISA",
+    "type": "CREDIT",
+    "category": "GOLD",
+    "issuer": "LANDESBANK BADEN-WUERTTEMBERG",
+    "countryCode": "DE",
+    "country": "GERMANY"
+   },
+   {
+    "bin": "424202",
+    "brand": "VISA",
+    "type": "CREDIT",
+    "category": null,
+    "issuer": null,
+    "countryCode": "DE",
+    "country": "GERMANY"
+   },
+   {
+    "bin": "424203",
+    "brand": "VISA",
+    "type": "CREDIT",
+    "category": null,
+    "issuer": null,
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "424204",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "REWARDS",
+    "issuer": "PJSC BANK URALSIB",
+    "countryCode": "RU",
+    "country": "RUSSIAN FEDERATION"
+   },
+   {
+    "bin": "424205",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "REWARDS",
+    "issuer": "PJSC BANK URALSIB",
+    "countryCode": "RU",
+    "country": "RUSSIAN FEDERATION"
+   },
+   {
+    "bin": "424206",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "ELECTRON",
+    "issuer": "PUBLIC JOINT STOCK COMPANY BANK URALSIB",
+    "countryCode": "RU",
+    "country": "RUSSIAN FEDERATION"
+   },
+   {
+    "bin": "424207",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "BUSINESS",
+    "issuer": "PJSC BANK URALSIB",
+    "countryCode": "RU",
+    "country": "RUSSIAN FEDERATION"
+   },
+   {
+    "bin": "424208",
+    "brand": "VISA",
+    "type": "CREDIT",
+    "category": "CLASSIC",
+    "issuer": "BANCO SANTANDER TOTTA, S.A.",
+    "countryCode": "PT",
+    "country": "PORTUGAL"
+   },
+   {
+    "bin": "424209",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "INFINITE",
+    "issuer": "INVEST BANK PLC",
+    "countryCode": "JO",
+    "country": "JORDAN"
+   },
+   {
+    "bin": "424210",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "CLASSIC",
+    "issuer": "UNITED HOSPITAL CENTER FEDERAL CREDIT UNION",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "424211",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "CLASSIC",
+    "issuer": "POWER CREDIT UNION",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "424212",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "CLASSIC",
+    "issuer": "CARD SERVICES FOR CREDIT UNIONS",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "424213",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "CLASSIC",
+    "issuer": "CARD SERVICES FOR CREDIT UNIONS",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "424214",
+    "brand": "VISA",
+    "type": "CREDIT",
+    "category": null,
+    "issuer": null,
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "424215",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "GOLD",
+    "issuer": "JS COMMERCIAL MORTGAGE BANK IPOTEKA BANK",
+    "countryCode": "UZ",
+    "country": "UZBEKISTAN"
+   },
+   {
+    "bin": "424216",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "CLASSIC",
+    "issuer": "CARD SERVICES FOR CREDIT UNIONS",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "424217",
+    "brand": "VISA",
+    "type": "CREDIT",
+    "category": "CLASSIC",
+    "issuer": "INTL HDQTRS-CENTER OWNED",
+    "countryCode": "JO",
+    "country": "JORDAN"
+   },
+   {
+    "bin": "424218",
+    "brand": "VISA",
+    "type": "DEBIT",
+    "category": "PREPAID ELECTRON",
+    "issuer": "INTL HDQTRS-CENTER OWNED",
+    "countryCode": "JO",
+    "country": "JORDAN"
+   },
+   {
+    "bin": "424219",
+    "brand": "VISA",
+    "type": "CREDIT",
+    "category": null,
+    "issuer": null,
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   }
+  ]
+ },
+ "424242": {
+  "status": "ok",
+  "query": "424242",
+  "rows": [
+   {
+    "bin": "424242",
+    "brand": "VISA",
+    "type": "CREDIT",
+    "category": "CLASSIC",
+    "issuer": "STRIPE PAYMENTS UK, LTD.",
+    "countryCode": "GB",
+    "country": "UNITED KINGDOM"
+   }
+  ]
+ },
+ "527912": {
+  "status": "ok",
+  "query": "527912",
+  "rows": [
+   {
+    "bin": "527912",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "GOLD",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   }
+  ]
+ },
+ "378282": {
+  "status": "ok",
+  "query": "378282",
+  "rows": [
+   {
+    "bin": "378282",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "CORPORATE",
+    "issuer": "AMERICAN EXPRESS US CARS",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   }
+  ]
+ },
+ "601111": {
+  "status": "ok",
+  "query": "601111",
+  "rows": [
+   {
+    "bin": "601111",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER BANK",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   }
+  ]
+ },
+ "379550": {
+  "status": "ok",
+  "query": "379550",
+  "rows": [
+   {
+    "bin": "379550",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "NFCU",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   }
+  ]
+ },
+ "5279": {
+  "status": "ok",
+  "query": "5279",
+  "rows": [
+   {
+    "bin": "527900",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527901",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "B2B",
+    "issuer": "SUNRATE PARTNERS UK, LTD.",
+    "countryCode": "GB",
+    "country": "UNITED KINGDOM"
+   },
+   {
+    "bin": "527902",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527903",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527904",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527905",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527906",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527907",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527908",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527909",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527910",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "GOLD",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527911",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "BUSINESS",
+    "issuer": "CASCADE COMMUNITY FEDERAL CREDIT UNION",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "527912",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "GOLD",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527913",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "STANDARD",
+    "issuer": "SHINHAN BANK VIETNAM, LTD.",
+    "countryCode": "VN",
+    "country": "VIET NAM"
+   },
+   {
+    "bin": "527914",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527915",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "MIXED PRODUCT",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527916",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "PLATINUM",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527917",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "PLATINUM",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527918",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "GOLD",
+    "issuer": "MITSUBISHI UFJ NICOS CO., LTD.",
+    "countryCode": "JP",
+    "country": "JAPAN"
+   },
+   {
+    "bin": "527919",
+    "brand": "MASTERCARD",
+    "type": "CREDIT",
+    "category": "WORLD ELITE",
+    "issuer": "CUSTOMERS BANK",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   }
+  ]
+ },
+ "3782": {
+  "status": "ok",
+  "query": "3782",
+  "rows": [
+   {
+    "bin": "378200",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378201",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378202",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378203",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378204",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378205",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378206",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378207",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378208",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378209",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378210",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378211",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378212",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378213",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378214",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378215",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378216",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378217",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378218",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "378219",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AMERICAN EXPRESS US CONSUMER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   }
+  ]
+ },
+ "6011": {
+  "status": "ok",
+  "query": "6011",
+  "rows": [
+   {
+    "bin": "601100",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PLATINUM",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601101",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601102",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601103",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601104",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601105",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601106",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601107",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601108",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601109",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601110",
+    "brand": "PRIVATE LABEL",
+    "type": "CREDIT",
+    "category": "GOLD",
+    "issuer": "POSTAL SAVINGS BANK OF CHINA",
+    "countryCode": "CN",
+    "country": "CHINA"
+   },
+   {
+    "bin": "601111",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER BANK",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601120",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601121",
+    "brand": "DISCOVER",
+    "type": "DEBIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601122",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "COMMERCIAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601123",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601124",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601125",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601126",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "601127",
+    "brand": "DISCOVER",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "DISCOVER ISSUER",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   }
+  ]
+ },
+ "3795": {
+  "status": "ok",
+  "query": "3795",
+  "rows": [
+   {
+    "bin": "379500",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "CORPORATE",
+    "issuer": "AMEX GCS GERMANY-GBP",
+    "countryCode": "DE",
+    "country": "GERMANY"
+   },
+   {
+    "bin": "379501",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "CORPORATE",
+    "issuer": "AMEX GCS US-MXN",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "379502",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "CORPORATE",
+    "issuer": "AMEX GCS US-CAD",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "379503",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "CORPORATE",
+    "issuer": "AMEX GCS US-GBP",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "379504",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "CORPORATE",
+    "issuer": "AMEX GCS US-EUR",
+    "countryCode": "US",
+    "country": "UNITED STATES"
+   },
+   {
+    "bin": "379505",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "CORPORATE",
+    "issuer": "AMEX GCS GERMANY -USD",
+    "countryCode": "DE",
+    "country": "GERMANY"
+   },
+   {
+    "bin": "379506",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "CORPORATE",
+    "issuer": "AMEX GCS UK-USD",
+    "countryCode": "GB",
+    "country": "UNITED KINGDOM"
+   },
+   {
+    "bin": "379507",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMEX UK GLOBESTAR",
+    "countryCode": "GB",
+    "country": "UNITED KINGDOM"
+   },
+   {
+    "bin": "379508",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AEI ITALY GSTAR CON CHARGE",
+    "countryCode": "IT",
+    "country": "ITALY"
+   },
+   {
+    "bin": "379509",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMEX GERMANY GLOBESTAR",
+    "countryCode": "DE",
+    "country": "GERMANY"
+   },
+   {
+    "bin": "379510",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMEX FRANCE GLOBESTAR CHARGE",
+    "countryCode": "FR",
+    "country": "FRANCE"
+   },
+   {
+    "bin": "379511",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMEX NETHERLANDS CONSUMER",
+    "countryCode": "NL",
+    "country": "NETHERLANDS"
+   },
+   {
+    "bin": "379512",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMEX AUSTRIA GLOBESTAR CHARGE",
+    "countryCode": "AT",
+    "country": "AUSTRIA"
+   },
+   {
+    "bin": "379513",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "SMALL BUSINESS",
+    "issuer": "AMEX ESPANA CARD GLOBESTAR CHARGE",
+    "countryCode": "ES",
+    "country": "SPAIN"
+   },
+   {
+    "bin": "379514",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AE AUSTRALIA LTD GSTAR CONS REVOLVE",
+    "countryCode": "AU",
+    "country": "AUSTRALIA"
+   },
+   {
+    "bin": "379515",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AE AUSTRALIA LTD GSTAR CONS REVOLVE",
+    "countryCode": "AU",
+    "country": "AUSTRALIA"
+   },
+   {
+    "bin": "379516",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AE AUSTRALIA LTD GSTAR CONS REVOLVE",
+    "countryCode": "AU",
+    "country": "AUSTRALIA"
+   },
+   {
+    "bin": "379517",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AE AUSTRALIA LTD GSTAR CONS REVOLVE",
+    "countryCode": "AU",
+    "country": "AUSTRALIA"
+   },
+   {
+    "bin": "379518",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AE AUSTRALIA LTD GSTAR CONS REVOLVE",
+    "countryCode": "AU",
+    "country": "AUSTRALIA"
+   },
+   {
+    "bin": "379519",
+    "brand": "AMERICAN EXPRESS",
+    "type": "CREDIT",
+    "category": "PERSONAL",
+    "issuer": "AE AUSTRALIA LTD GSTAR CONS REVOLVE",
+    "countryCode": "AU",
+    "country": "AUSTRALIA"
+   }
+  ]
+ }
+}
