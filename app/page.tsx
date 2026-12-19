@@ -66,7 +66,7 @@ export default function LandingPage() {
               {link.label}
             </Link>
           ))}
-          <a href="https://t.me/masantoid" target="_blank" rel="noreferrer noopener">
+          <a href="https://t.me/FmcStore1" target="_blank" rel="noreferrer noopener">
             Telegram
           </a>
         </nav>
@@ -132,7 +132,7 @@ export default function LandingPage() {
 
       <footer className="landing__foot">
         <span>Utilities for quick checks.</span>
-        <a className="footlink" href="https://t.me/masantoid" target="_blank" rel="noreferrer noopener">
+        <a className="footlink" href="https://t.me/FmcStore1" target="_blank" rel="noreferrer noopener">
           <IconTelegram size={14} />
           Telegram channel
         </a>

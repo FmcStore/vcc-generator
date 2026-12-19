@@ -45,7 +45,7 @@ export function AppShell({ active, children }: { active: NavKey; children: React
         <div className="sidebar__foot">
           <a
             className="nav__link"
-            href="https://t.me/masantoid"
+            href="https://t.me/FmcStore1"
             target="_blank"
             rel="noreferrer noopener"
           >
@@ -88,7 +88,7 @@ export function AppShell({ active, children }: { active: NavKey; children: React
           <span className="nav-icons__sep" aria-hidden="true" />
           <a
             className="nav-icon"
-            href="https://t.me/masantoid"
+            href="https://t.me/FmcStore1"
             target="_blank"
             rel="noreferrer noopener"
             aria-label="Telegram channel"
@@ -103,7 +103,7 @@ export function AppShell({ active, children }: { active: NavKey; children: React
         <span>guar · card and token utilities</span>
         <a
           className="footlink"
-          href="https://t.me/masantoid"
+          href="https://t.me/FmcStore1"
           target="_blank"
           rel="noreferrer noopener"
         >
