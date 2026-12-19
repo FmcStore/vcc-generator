@@ -3,6 +3,8 @@ import { IconChevronRight } from "@/components/icons";
 import { FREE_BINS } from "@/lib/free-bin";
 import Link from "next/link";
 
+const BRAND_LABEL: Record<string, string> = { visa: "VISA", mastercard: "MC", amex: "AMEX" };
+
 export default function FreeBinPage() {
   return (
     <AppShell active="free-bin">
@@ -22,7 +24,7 @@ export default function FreeBinPage() {
             {FREE_BINS.map((entry) => (
               <Link key={entry.slug} className="entry" href={`/free-bin/${entry.slug}`}>
                 <span className="entry__net" data-brand={entry.brand}>
-                  {entry.brand === "mastercard" ? "MC" : "AMEX"}
+                  {BRAND_LABEL[entry.brand] ?? entry.brand.toUpperCase()}
                 </span>
                 <span className="entry__name">{entry.name}</span>
                 {entry.region && <span className="entry__region">{entry.region}</span>}

@@ -12,6 +12,7 @@ export const FREE_BINS: FreeBin[] = [
   { slug: "gemini", name: "Gemini Free Trial", bin: "527912", brand: "mastercard", region: "USA" },
   { slug: "boxd", name: "Boxd Free Trial", bin: "37955003", brand: "amex", region: "" },
   { slug: "novita", name: "Novita Free Trial", bin: "37955003", brand: "amex", region: "" },
+  { slug: "visa-444363", name: "Visa 444363", bin: "444363", brand: "visa", region: "" },
 ];
 
 export function freeBinBySlug(slug: string): FreeBin | undefined {

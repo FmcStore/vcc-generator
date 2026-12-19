@@ -7,6 +7,8 @@ import { IconArrowLeft, IconArrowRight } from "@/components/icons";
 import { detectBrand } from "@/lib/generator";
 import { freeBinBySlug } from "@/lib/free-bin";
 
+const BRAND_NAME: Record<string, string> = { visa: "Visa", mastercard: "Mastercard", amex: "Amex" };
+
 export async function generateMetadata({
   params,
 }: {
@@ -54,8 +56,8 @@ export default async function FreeBinDetailPage({
               <span>Network</span>
               <strong>
                 <span className="tag" data-brand={entry.brand}>
-                  {entry.brand === "mastercard" && <BrandLogo id="mastercard" size={11} />}
-                  {entry.brand === "mastercard" ? "Mastercard" : "Amex"}
+                  {entry.brand !== "unknown" && <BrandLogo id={entry.brand} size={11} />}
+                  {BRAND_NAME[entry.brand] ?? entry.brand}
                 </span>
               </strong>
             </div>
